@@ -78,7 +78,9 @@ const mainSt: React.CSSProperties={
   marginLeft: '5%',
   marginBottom:"27rem",
   fontSize: '18px',
-  fontFamily: "sans-serif"
+  fontFamily: "sans-serif",
+  display: "flex",
+  flexDirection: "column"
 }
 const ttlStyle:React.CSSProperties={
   position: "fixed",
@@ -89,12 +91,16 @@ const ttlStyle:React.CSSProperties={
 const blocksHolder:React.CSSProperties={
   display: "flex",
   flexDirection: "column",
-  gap: "1rem"
+  gap: "1rem",
+  overflowY: "auto",
+  height: "calc(100% - 3rem)",
+  paddingRight: "1rem"
 }
 
 const boxStyle:React.CSSProperties={
   display: "inline-flex",
   gap: "10px",
+  flexShrink: 0
   
 }
 const imgDivs:React.CSSProperties={
